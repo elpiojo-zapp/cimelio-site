@@ -14,12 +14,9 @@ type SiteCopy = {
     title: string;
     intro: string;
     contact: string;
-    howItWorks: string;
     principlesLabel: string;
     principles: Array<{ title: string; body: string }>;
-    stepsEyebrow: string;
-    stepsTitle: string;
-    steps: Array<{ title: string; body: string }>;
+    statement: string;
     supportEyebrow: string;
     supportTitle: string;
     supportBody: string;
@@ -65,22 +62,15 @@ const copy: Record<Language, SiteCopy> = {
     home: {
       eyebrow: "Cimelio",
       title: "La tua memoria, sul tuo dispositivo.",
-      intro: "Salva ciò che conta per ritrovarlo quando serve: link, testi, immagini, PDF e note. Cimelio parte dal locale, non dal cloud.",
+      intro: "Salva ciò che conta per ritrovarlo quando serve: link, testi, immagini, PDF e note. Il tuo archivio resta nelle tue mani.",
       contact: "Contatta il supporto",
-      howItWorks: "Come funziona",
       principlesLabel: "Principi di Cimelio",
       principles: [
-        { title: "Locale per impostazione predefinita", body: "L'archivio vive sul dispositivo su cui usi Cimelio. Non è un servizio di sincronizzazione tra telefono e computer." },
+        { title: "Un archivio tutto tuo", body: "Quello che aggiungi resta sul dispositivo in cui lo salvi. Non viene copiato automaticamente altrove." },
         { title: "Portabilità sotto il tuo controllo", body: "Puoi esportare una copia cifrata del tuo archivio. La passphrase non viene conservata da Cimelio." },
-        { title: "Ricerca locale, controllo tuo", body: "Cerca tra i contenuti e nel testo riconosciuto direttamente sul dispositivo. I tuoi file non vengono inviati a servizi esterni per questa ricerca." },
+        { title: "Ritrova ciò che conta", body: "Cerca tra i contenuti e nel testo riconosciuto direttamente sul dispositivo. I tuoi file non vengono inviati a servizi esterni per questa ricerca." },
       ],
-      stepsEyebrow: "Come funziona",
-      stepsTitle: "Raccogli. Ritrova. Conserva.",
-      steps: [
-        { title: "Salva ciò che vuoi ricordare.", body: "Aggiungi un link, un testo, un'immagine, un PDF o una nota: lo ritroverai quando ti serve." },
-        { title: "Annota il contesto.", body: "Titoli e note ti aiutano a ricordare perché una cosa era importante." },
-        { title: "Ritrova in seguito.", body: "Cerca fra i contenuti e il testo riconosciuto localmente, quando ne hai davvero bisogno." },
-      ],
+      statement: "Non devi ricordarti tutto. Devi solo poterlo ritrovare.",
       supportEyebrow: "Hai bisogno di aiuto?",
       supportTitle: "Scrivici direttamente.",
       supportBody: "Per assistenza, segnalazioni o feedback sul prodotto, usa l'indirizzo ufficiale di Cimelio.",
@@ -134,22 +124,15 @@ const copy: Record<Language, SiteCopy> = {
     home: {
       eyebrow: "Cimelio",
       title: "Your memory, on your device.",
-      intro: "Save what matters so you can find it when you need it: links, text, images, PDFs and notes. Cimelio starts locally, not in the cloud.",
+      intro: "Save what matters so you can find it when you need it: links, text, images, PDFs and notes. Your archive stays in your hands.",
       contact: "Contact support",
-      howItWorks: "How it works",
       principlesLabel: "Cimelio principles",
       principles: [
-        { title: "Local by default", body: "Your archive lives on the device where you use Cimelio. It is not a synchronization service between phone and computer." },
+        { title: "An archive that is truly yours", body: "What you add stays on the device where you save it. It is not copied elsewhere automatically." },
         { title: "Portability under your control", body: "You can export an encrypted copy of your archive. Cimelio does not keep your passphrase." },
-        { title: "Local search, your control", body: "Search through your content and recognized text directly on your device. Your files are not sent to external services for this search." },
+        { title: "Find what matters", body: "Search through your content and recognized text directly on your device. Your files are not sent to external services for this search." },
       ],
-      stepsEyebrow: "How it works",
-      stepsTitle: "Collect. Find. Keep.",
-      steps: [
-        { title: "Save what you want to remember.", body: "Add a link, text, image, PDF or note, then find it again when you need it." },
-        { title: "Add context.", body: "Titles and notes help you remember why something mattered." },
-        { title: "Find it later.", body: "Search through your content and locally recognized text when you actually need it." },
-      ],
+      statement: "You do not have to remember everything. You only need to be able to find it again.",
       supportEyebrow: "Need help?",
       supportTitle: "Write to us directly.",
       supportBody: "For support, reports or product feedback, use Cimelio's official address.",
@@ -205,22 +188,15 @@ const copy: Record<Language, SiteCopy> = {
     home: {
       eyebrow: "Cimelio",
       title: "Votre mémoire, sur votre appareil.",
-      intro: "Enregistrez ce qui compte pour le retrouver lorsque vous en avez besoin : liens, textes, images, PDF et notes. Cimelio commence en local, pas dans le cloud.",
+      intro: "Enregistrez ce qui compte pour le retrouver lorsque vous en avez besoin : liens, textes, images, PDF et notes. Votre archive reste entre vos mains.",
       contact: "Contacter l'assistance",
-      howItWorks: "Comment ça marche",
       principlesLabel: "Principes de Cimelio",
       principles: [
-        { title: "Local par défaut", body: "Votre archive vit sur l'appareil où vous utilisez Cimelio. Ce n'est pas un service de synchronisation entre téléphone et ordinateur." },
+        { title: "Une archive qui vous appartient", body: "Ce que vous ajoutez reste sur l'appareil où vous l'enregistrez. Rien n'est copié automatiquement ailleurs." },
         { title: "Portabilité sous votre contrôle", body: "Vous pouvez exporter une copie chiffrée de votre archive. Cimelio ne conserve pas votre phrase secrète." },
-        { title: "Recherche locale, sous votre contrôle", body: "Recherchez dans vos contenus et le texte reconnu directement sur votre appareil. Vos fichiers ne sont pas envoyés à des services externes pour cette recherche." },
+        { title: "Retrouvez ce qui compte", body: "Recherchez dans vos contenus et le texte reconnu directement sur votre appareil. Vos fichiers ne sont pas envoyés à des services externes pour cette recherche." },
       ],
-      stepsEyebrow: "Comment ça marche",
-      stepsTitle: "Collectez. Retrouvez. Conservez.",
-      steps: [
-        { title: "Enregistrez ce que vous voulez retenir.", body: "Ajoutez un lien, un texte, une image, un PDF ou une note : vous le retrouverez quand vous en aurez besoin." },
-        { title: "Ajoutez du contexte.", body: "Les titres et les notes vous aident à vous rappeler pourquoi quelque chose comptait." },
-        { title: "Retrouvez-le plus tard.", body: "Recherchez dans vos contenus et dans le texte reconnu localement lorsque vous en avez réellement besoin." },
-      ],
+      statement: "Vous n'avez pas besoin de tout retenir. Il suffit de pouvoir le retrouver.",
       supportEyebrow: "Besoin d'aide ?",
       supportTitle: "Écrivez-nous directement.",
       supportBody: "Pour l'assistance, les signalements ou les retours produit, utilisez l'adresse officielle de Cimelio.",
@@ -276,22 +252,15 @@ const copy: Record<Language, SiteCopy> = {
     home: {
       eyebrow: "Cimelio",
       title: "Tu memoria, en tu dispositivo.",
-      intro: "Guarda lo que importa para encontrarlo cuando lo necesites: enlaces, textos, imágenes, PDF y notas. Cimelio empieza en local, no en la nube.",
+      intro: "Guarda lo que importa para encontrarlo cuando lo necesites: enlaces, textos, imágenes, PDF y notas. Tu archivo permanece en tus manos.",
       contact: "Contactar con soporte",
-      howItWorks: "Cómo funciona",
       principlesLabel: "Principios de Cimelio",
       principles: [
-        { title: "Local por defecto", body: "Tu archivo vive en el dispositivo donde usas Cimelio. No es un servicio de sincronización entre el teléfono y el ordenador." },
+        { title: "Un archivo que es realmente tuyo", body: "Lo que añades permanece en el dispositivo donde lo guardas. No se copia automáticamente en otro lugar." },
         { title: "Portabilidad bajo tu control", body: "Puedes exportar una copia cifrada de tu archivo. Cimelio no guarda tu frase de acceso." },
-        { title: "Búsqueda local, bajo tu control", body: "Busca entre tus contenidos y el texto reconocido directamente en tu dispositivo. Tus archivos no se envían a servicios externos para esta búsqueda." },
+        { title: "Encuentra lo que importa", body: "Busca entre tus contenidos y el texto reconocido directamente en tu dispositivo. Tus archivos no se envían a servicios externos para esta búsqueda." },
       ],
-      stepsEyebrow: "Cómo funciona",
-      stepsTitle: "Recoge. Encuentra. Conserva.",
-      steps: [
-        { title: "Guarda lo que quieras recordar.", body: "Añade un enlace, texto, imagen, PDF o nota: lo encontrarás cuando lo necesites." },
-        { title: "Añade contexto.", body: "Los títulos y las notas te ayudan a recordar por qué algo era importante." },
-        { title: "Encuéntralo más tarde.", body: "Busca entre tus contenidos y el texto reconocido localmente cuando realmente lo necesites." },
-      ],
+      statement: "No tienes que recordarlo todo. Solo necesitas poder encontrarlo de nuevo.",
       supportEyebrow: "¿Necesitas ayuda?",
       supportTitle: "Escríbenos directamente.",
       supportBody: "Para asistencia, avisos o comentarios sobre el producto, utiliza la dirección oficial de Cimelio.",
@@ -347,22 +316,15 @@ const copy: Record<Language, SiteCopy> = {
     home: {
       eyebrow: "Cimelio",
       title: "Deine Erinnerung, auf deinem Gerät.",
-      intro: "Speichere, was wichtig ist, um es bei Bedarf wiederzufinden: Links, Texte, Bilder, PDFs und Notizen. Cimelio beginnt lokal, nicht in der Cloud.",
+      intro: "Speichere, was wichtig ist, um es bei Bedarf wiederzufinden: Links, Texte, Bilder, PDFs und Notizen. Dein Archiv bleibt in deinen Händen.",
       contact: "Support kontaktieren",
-      howItWorks: "So funktioniert es",
       principlesLabel: "Cimelio-Prinzipien",
       principles: [
-        { title: "Standardmäßig lokal", body: "Dein Archiv befindet sich auf dem Gerät, auf dem du Cimelio nutzt. Es ist kein Synchronisierungsdienst zwischen Telefon und Computer." },
+        { title: "Ein Archiv, das ganz dir gehört", body: "Was du hinzufügst, bleibt auf dem Gerät, auf dem du es speicherst. Es wird nicht automatisch woanders kopiert." },
         { title: "Portabilität unter deiner Kontrolle", body: "Du kannst eine verschlüsselte Kopie deines Archivs exportieren. Cimelio speichert deine Passphrase nicht." },
-        { title: "Lokale Suche, deine Kontrolle", body: "Durchsuche deine Inhalte und erkannten Text direkt auf deinem Gerät. Deine Dateien werden für diese Suche nicht an externe Dienste gesendet." },
+        { title: "Finde, was zählt", body: "Durchsuche deine Inhalte und erkannten Text direkt auf deinem Gerät. Deine Dateien werden für diese Suche nicht an externe Dienste gesendet." },
       ],
-      stepsEyebrow: "So funktioniert es",
-      stepsTitle: "Sammeln. Finden. Bewahren.",
-      steps: [
-        { title: "Speichere, woran du dich erinnern möchtest.", body: "Füge einen Link, Text, ein Bild, PDF oder eine Notiz hinzu: Du findest es wieder, wenn du es brauchst." },
-        { title: "Füge Kontext hinzu.", body: "Titel und Notizen helfen dir, dich daran zu erinnern, warum etwas wichtig war." },
-        { title: "Finde es später wieder.", body: "Durchsuche deine Inhalte und lokal erkannten Text genau dann, wenn du ihn brauchst." },
-      ],
+      statement: "Du musst dir nicht alles merken. Du musst es nur wiederfinden können.",
       supportEyebrow: "Brauchst du Hilfe?",
       supportTitle: "Schreib uns direkt.",
       supportBody: "Für Unterstützung, Meldungen oder Produktfeedback nutze die offizielle Adresse von Cimelio.",
@@ -449,7 +411,7 @@ function LegalPage({ title, updated, reference, children, ...shell }: PageProps 
 function HomePage({ text, ...shell }: PageProps) {
   const { home } = text;
   const principleIcons = ["📱", "🔒", "🔎"];
-  return <PageShell {...shell} text={text}><main><section className="hero" aria-labelledby="hero-title"><p className="eyebrow">{home.eyebrow}</p><h1 id="hero-title">{home.title}</h1><p className="hero-copy">{home.intro}</p><div className="hero-actions"><a className="button button-primary" href="mailto:support@cimelio.app">{home.contact}</a><a className="button button-secondary" href="#come-funziona">{home.howItWorks}</a></div></section><section className="principles" aria-label={home.principlesLabel}>{home.principles.map((principle, index) => <article key={principle.title}><span className="principle-icon" aria-hidden="true">{principleIcons[index]}</span><h2>{principle.title}</h2><p>{principle.body}</p></article>)}</section><section className="how-it-works" id="come-funziona" aria-labelledby="how-title"><div><p className="eyebrow">{home.stepsEyebrow}</p><h2 id="how-title">{home.stepsTitle}</h2></div><ol>{home.steps.map((step) => <li key={step.title}><strong>{step.title}</strong> {step.body}</li>)}</ol></section><section className="support-panel" aria-labelledby="support-title"><div><p className="eyebrow">{home.supportEyebrow}</p><h2 id="support-title">{home.supportTitle}</h2><p>{home.supportBody}</p></div><a className="email-link" href="mailto:support@cimelio.app">support@cimelio.app</a></section></main></PageShell>;
+  return <PageShell {...shell} text={text}><main><section className="hero" aria-labelledby="hero-title"><p className="eyebrow">{home.eyebrow}</p><h1 id="hero-title">{home.title}</h1><p className="hero-copy">{home.intro}</p><div className="hero-actions"><a className="button button-primary" href="mailto:support@cimelio.app">{home.contact}</a></div></section><section className="principles" aria-label={home.principlesLabel}>{home.principles.map((principle, index) => <article key={principle.title}><span className="principle-icon" aria-hidden="true">{principleIcons[index]}</span><h2>{principle.title}</h2><p>{principle.body}</p></article>)}</section><section className="memory-statement" aria-label={home.statement}><h2>{home.statement}</h2></section><section className="support-panel" aria-labelledby="support-title"><div><p className="eyebrow">{home.supportEyebrow}</p><h2 id="support-title">{home.supportTitle}</h2><p>{home.supportBody}</p></div><a className="email-link" href="mailto:support@cimelio.app">support@cimelio.app</a></section></main></PageShell>;
 }
 
 function PrivacyPage({ text, ...shell }: PageProps) {
